@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | Vibe Tourism</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html"><i class="fa-solid fa-earth-asia"></i><span>Vibe Tourism</span></a></div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <select class="language">
+                <option>English</option>
+                <option>हिन्दी</option>
+                <option>मराठी</option>
+            </select>
+            <a href="booking.html" class="book-btn">Book Now</a>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero booking-hero-bg compact">
+    <div class="hero-content">
+        <h1>My Account</h1>
+        <p>Aapki bookings aur saved packages ek jagah.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> / My Account</div>
+    </div>
+</section>
+
+<section class="vt-account-section">
+    <div id="accountBox">
+        <div class="vt-account-head">
+            <div class="vt-avatar"><i class="fa-solid fa-circle-user"></i></div>
+            <div class="vt-account-info"><h2 id="accName"></h2><p id="accEmail" class="vt-muted"></p></div>
+            <div class="vt-row">
+                <a href="admin.html" id="adminLink" class="vt-ghost-btn" hidden>Admin dashboard</a>
+                <button type="button" id="logoutBtn" class="vt-ghost-btn">Logout</button>
+            </div>
+        </div>
+        <div class="vt-tabs">
+            <button type="button" class="active" data-tab="bookings">My bookings</button>
+            <button type="button" data-tab="saved">Saved packages</button>
+        </div>
+        <div id="panelBookings"><p class="vt-muted">Loading...</p></div>
+        <div id="panelSaved" hidden><p class="vt-muted">Loading...</p></div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h2>Vibe Tourism</h2>
+            <p>Explore beautiful destinations, book amazing tours and create unforgettable memories with Vibe Tourism.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-box">
+            <h3>Popular Places</h3>
+            <a href="destinations.html">Goa</a>
+            <a href="destinations.html">Matheran</a>
+            <a href="destinations.html">Kashmir</a>
+            <a href="destinations.html">Manali</a>
+            <a href="destinations.html">Kerala</a>
+            <a href="destinations.html">Jaipur</a>
+        </div>
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Mumbai, Maharashtra</p>
+            <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+            <p><i class="fa-solid fa-envelope"></i> info@vibetourism.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Vibe Tourism | All Rights Reserved.</p></div>
+</footer>
+
+<button id="topBtn"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/script.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages | Vibe Tourism</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html"><i class="fa-solid fa-earth-asia"></i><span>Vibe Tourism</span></a></div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html" class="active">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <select class="language">
+                <option>English</option>
+                <option>हिन्दी</option>
+                <option>मराठी</option>
+            </select>
+            <a href="booking.html" class="book-btn">Book Now</a>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero packages-hero-bg">
+    <div class="hero-content">
+        <h1>Tour Packages</h1>
+        <p>All-inclusive packages covering stay, transport and sightseeing — pick one and we'll handle the rest.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> / Packages</div>
+    </div>
+</section>
+
+<section class="all-packages">
+    <div class="section-title">
+        <span class="eyebrow">Best Value Tours</span>
+        <h2>Choose Your Package</h2>
+        <p>Every package includes stay, breakfast, local transport and a dedicated tour guide.</p>
+    </div>
+
+    <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="budget">Budget</button>
+        <button class="filter-btn" data-filter="popular">Popular</button>
+        <button class="filter-btn" data-filter="luxury">Luxury</button>
+    </div>
+
+    <div class="package-container" data-live>
+
+        <div class="package-card" data-category="budget">
+            <span class="package-badge">Best Seller</span>
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800" alt="Goa Package">
+            <div class="package-content">
+                <h3>Goa Beach Escape</h3>
+                <p>4 Days • 3 Nights</p>
+                <div class="package-includes">
+                    <span>🏨 Hotel</span><span>🍳 Breakfast</span><span>🚗 Transfers</span>
+                </div>
+                <span class="price"><small>₹17,999</small> ₹14,999</span>
+                <div class="package-rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                <a href="booking.html" class="package-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="package-card" data-category="popular">
+            <span class="package-badge">Most Loved</span>
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800" alt="Kashmir Package">
+            <div class="package-content">
+                <h3>Kashmir Paradise</h3>
+                <p>6 Days • 5 Nights</p>
+                <div class="package-includes">
+                    <span>🏨 Hotel</span><span>🍽️ All Meals</span><span>🚗 Transfers</span><span>🛶 Shikara Ride</span>
+                </div>
+                <span class="price">₹24,999</span>
+                <div class="package-rating">⭐⭐⭐⭐⭐ (5.0)</div>
+                <a href="booking.html" class="package-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="package-card" data-category="popular">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" alt="Manali Package">
+            <div class="package-content">
+                <h3>Manali Adventure</h3>
+                <p>5 Days • 4 Nights</p>
+                <div class="package-includes">
+                    <span>🏨 Hotel</span><span>🍳 Breakfast</span><span>🏔️ Adventure Sports</span>
+                </div>
+                <span class="price">₹18,499</span>
+                <div class="package-rating">⭐⭐⭐⭐☆ (4.8)</div>
+                <a href="booking.html" class="package-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="package-card" data-category="luxury">
+            <span class="package-badge">Premium</span>
+            <img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e?w=800" alt="Kerala Package">
+            <div class="package-content">
+                <h3>Kerala Backwaters</h3>
+                <p>5 Days • 4 Nights</p>
+                <div class="package-includes">
+                    <span>🛥️ Houseboat</span><span>🍽️ All Meals</span><span>💆 Spa</span>
+                </div>
+                <span class="price">₹21,999</span>
+                <div class="package-rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                <a href="booking.html" class="package-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="package-card" data-category="budget">
+            <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?w=800" alt="Jaipur Package">
+            <div class="package-content">
+                <h3>Jaipur Heritage Tour</h3>
+                <p>3 Days • 2 Nights</p>
+                <div class="package-includes">
+                    <span>🏨 Hotel</span><span>🍳 Breakfast</span><span>🏰 Fort Entry</span>
+                </div>
+                <span class="price">₹16,999</span>
+                <div class="package-rating">⭐⭐⭐⭐☆ (4.7)</div>
+                <a href="booking.html" class="package-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="package-card" data-category="budget">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Matheran Package">
+            <div class="package-content">
+                <h3>Matheran Hill Retreat</h3>
+                <p>2 Days • 1 Night</p>
+                <div class="package-includes">
+                    <span>🏨 Resort</span><span>🍳 Breakfast</span><span>🚂 Toy Train</span>
+                </div>
+                <span class="price">₹9,999</span>
+                <div class="package-rating">⭐⭐⭐⭐☆ (4.6)</div>
+                <a href="booking.html" class="package-btn">Book Now</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="why-choose">
+    <div class="section-title">
+        <h2>What's Included In Every Package</h2>
+        <p>Travel with confidence — everything's taken care of.</p>
+    </div>
+    <div class="why-container">
+        <div class="why-box">
+            <i class="fa-solid fa-hotel"></i>
+            <h3>Handpicked Stays</h3>
+            <p>Comfortable, well-rated hotels and resorts at every destination.</p>
+        </div>
+        <div class="why-box">
+            <i class="fa-solid fa-bus"></i>
+            <h3>Local Transport</h3>
+            <p>All transfers and sightseeing travel included in the package.</p>
+        </div>
+        <div class="why-box">
+            <i class="fa-solid fa-user-tie"></i>
+            <h3>Dedicated Guide</h3>
+            <p>An experienced local guide accompanies every tour group.</p>
+        </div>
+        <div class="why-box">
+            <i class="fa-solid fa-rotate-left"></i>
+            <h3>Free Cancellation</h3>
+            <p>Flexible cancellation up to 7 days before your trip starts.</p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h2>Vibe Tourism</h2>
+            <p>Explore beautiful destinations, book amazing tours and create unforgettable memories with Vibe Tourism.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-box">
+            <h3>Popular Places</h3>
+            <a href="destinations.html">Goa</a>
+            <a href="destinations.html">Matheran</a>
+            <a href="destinations.html">Kashmir</a>
+            <a href="destinations.html">Manali</a>
+            <a href="destinations.html">Kerala</a>
+            <a href="destinations.html">Jaipur</a>
+        </div>
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Mumbai, Maharashtra</p>
+            <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+            <p><i class="fa-solid fa-envelope"></i> info@vibetourism.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Vibe Tourism | All Rights Reserved.</p></div>
+</footer>
+
+<button id="topBtn"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/script.js"></script>
+<script src="js/packages.js"></script>
+</body>
+</html>

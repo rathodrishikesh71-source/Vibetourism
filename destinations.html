@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Vibe Tourism</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html"><i class="fa-solid fa-earth-asia"></i><span>Vibe Tourism</span></a></div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html" class="active">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <select class="language">
+                <option>English</option>
+                <option>हिन्दी</option>
+                <option>मराठी</option>
+            </select>
+            <a href="booking.html" class="book-btn">Book Now</a>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero destinations-hero-bg">
+    <div class="hero-content">
+        <h1>Explore Our Destinations</h1>
+        <p>From misty hill stations to sun-kissed beaches — find the perfect place for your next escape.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> / Destinations</div>
+    </div>
+</section>
+
+<section class="all-destinations">
+    <div class="section-title">
+        <span class="eyebrow">100+ Destinations</span>
+        <h2>Handpicked Places to Visit</h2>
+        <p>Filter by category and discover a destination that matches your travel mood.</p>
+    </div>
+
+    <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="beach">Beach</button>
+        <button class="filter-btn" data-filter="hill">Hill Station</button>
+        <button class="filter-btn" data-filter="heritage">Heritage</button>
+        <button class="filter-btn" data-filter="adventure">Adventure</button>
+    </div>
+
+    <div class="destination-container">
+
+        <div class="destination-card" data-category="hill">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Matheran">
+            <div class="destination-content">
+                <h3>Matheran</h3>
+                <p>Maharashtra's beautiful hill station famous for toy train and scenic viewpoints.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Maharashtra</span></div>
+                <a href="booking.html?destination=Matheran" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="beach">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800" alt="Goa">
+            <div class="destination-content">
+                <h3>Goa</h3>
+                <p>Relax on stunning beaches and enjoy nightlife, water sports and delicious seafood.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Goa</span></div>
+                <a href="booking.html?destination=Goa" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="adventure">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800" alt="Kashmir">
+            <div class="destination-content">
+                <h3>Kashmir</h3>
+                <p>Snow-capped mountains, Dal Lake and breathtaking valleys await you.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Jammu & Kashmir</span></div>
+                <a href="booking.html?destination=Kashmir" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="adventure">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" alt="Manali">
+            <div class="destination-content">
+                <h3>Manali</h3>
+                <p>Adventure, snowfall, mountains and unforgettable road trips.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Himachal Pradesh</span></div>
+                <a href="booking.html?destination=Manali" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="beach">
+            <img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e?w=800" alt="Kerala">
+            <div class="destination-content">
+                <h3>Kerala</h3>
+                <p>Backwaters, beaches, tea gardens and peaceful natural beauty.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Kerala</span></div>
+                <a href="booking.html?destination=Kerala" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="heritage">
+            <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?w=800" alt="Jaipur">
+            <div class="destination-content">
+                <h3>Jaipur</h3>
+                <p>Explore royal forts, palaces and the colorful culture of Rajasthan.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Rajasthan</span></div>
+                <a href="booking.html?destination=Jaipur" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="heritage">
+            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800" alt="Agra">
+            <div class="destination-content">
+                <h3>Agra</h3>
+                <p>Home to the iconic Taj Mahal and centuries of Mughal history.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Uttar Pradesh</span></div>
+                <a href="booking.html?destination=Agra" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="hill">
+            <img src="https://images.unsplash.com/photo-1544634076-a90160ddf22e?w=800" alt="Ooty">
+            <div class="destination-content">
+                <h3>Ooty</h3>
+                <p>Rolling tea estates, cool weather and the charm of the Nilgiris.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐☆</span><span>📍 Tamil Nadu</span></div>
+                <a href="booking.html?destination=Ooty" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="beach">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800" alt="Andaman">
+            <div class="destination-content">
+                <h3>Andaman Islands</h3>
+                <p>Crystal-clear waters, coral reefs and pristine white-sand beaches.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Andaman & Nicobar</span></div>
+                <a href="booking.html?destination=Andaman%20Islands" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="adventure">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800" alt="Rishikesh">
+            <div class="destination-content">
+                <h3>Rishikesh</h3>
+                <p>The adventure capital of India — rafting, camping and yoga by the Ganges.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Uttarakhand</span></div>
+                <a href="booking.html?destination=Rishikesh" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="heritage">
+            <img src="https://images.unsplash.com/photo-1595658658481-d53d3f999875?w=800" alt="Udaipur">
+            <div class="destination-content">
+                <h3>Udaipur</h3>
+                <p>The City of Lakes, known for its royal palaces and romantic charm.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐⭐</span><span>📍 Rajasthan</span></div>
+                <a href="booking.html?destination=Udaipur" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="hill">
+            <img src="https://images.unsplash.com/photo-1544461772-722f2a1a56f8?w=800" alt="Darjeeling">
+            <div class="destination-content">
+                <h3>Darjeeling</h3>
+                <p>Tea gardens, toy trains and stunning views of the Himalayas.</p>
+                <div class="destination-info"><span>⭐⭐⭐⭐☆</span><span>📍 West Bengal</span></div>
+                <a href="booking.html?destination=Darjeeling" class="card-btn">Book Now</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="newsletter">
+    <div class="newsletter-content">
+        <h2>Can't Decide Where to Go?</h2>
+        <p>Talk to our travel experts and let us plan the perfect trip for you.</p>
+        <div class="hero-buttons">
+            <a href="contact.html" class="primary-btn">Talk To An Expert</a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h2>Vibe Tourism</h2>
+            <p>Explore beautiful destinations, book amazing tours and create unforgettable memories with Vibe Tourism.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-box">
+            <h3>Popular Places</h3>
+            <a href="destinations.html">Goa</a>
+            <a href="destinations.html">Matheran</a>
+            <a href="destinations.html">Kashmir</a>
+            <a href="destinations.html">Manali</a>
+            <a href="destinations.html">Kerala</a>
+            <a href="destinations.html">Jaipur</a>
+        </div>
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Mumbai, Maharashtra</p>
+            <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+            <p><i class="fa-solid fa-envelope"></i> info@vibetourism.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Vibe Tourism | All Rights Reserved.</p></div>
+</footer>
+
+<button id="topBtn"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

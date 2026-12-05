@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now | Vibe Tourism</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html"><i class="fa-solid fa-earth-asia"></i><span>Vibe Tourism</span></a></div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <select class="language">
+                <option>English</option>
+                <option>हिन्दी</option>
+                <option>मराठी</option>
+            </select>
+            <a href="booking.html" class="book-btn">Book Now</a>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero booking-hero-bg">
+    <div class="hero-content">
+        <h1>Book Your Trip</h1>
+        <p>Fill in the details below and lock in your next adventure with Vibe Tourism.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> / Book Now</div>
+    </div>
+</section>
+
+<section class="booking-section">
+    <div class="booking-grid">
+
+        <div class="booking-form-box">
+            <h3>Booking Details</h3>
+            <p>Our team will confirm availability and reach out within a few hours.</p>
+            <form class="booking-form">
+                <div class="input-box">
+                    <label>Full Name</label>
+                    <input type="text" name="name" placeholder="Your name" required>
+                </div>
+                <div class="input-box">
+                    <label>Email Address</label>
+                    <input type="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="input-box">
+                    <label>Phone Number</label>
+                    <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+                </div>
+                <div class="input-box">
+                    <label>Preferred Travel Date</label>
+                    <input type="date" name="travel_date" required>
+                </div>
+                <div class="input-box">
+                    <label>Select Package</label>
+                    <select id="bookingPackage">
+                        <option>Goa Beach Escape</option>
+                        <option>Kashmir Paradise</option>
+                        <option>Manali Adventure</option>
+                        <option>Kerala Backwaters</option>
+                        <option>Jaipur Heritage Tour</option>
+                        <option>Matheran Hill Retreat</option>
+                    </select>
+                </div>
+                <div class="input-box">
+                    <label>Number of Travelers</label>
+                    <select id="bookingTravelers">
+                        <option value="1">1 Person</option>
+                        <option value="2" selected>2 Persons</option>
+                        <option value="3">3 Persons</option>
+                        <option value="4">4 Persons</option>
+                        <option value="5">5+ Persons</option>
+                    </select>
+                </div>
+                <div class="input-box full">
+                    <label>Special Requests (Optional)</label>
+                    <textarea name="message" placeholder="Room preference, dietary needs, accessibility requirements..."></textarea>
+                </div>
+                <button type="submit">Confirm Booking Request</button>
+            </form>
+        </div>
+
+        <div class="booking-summary">
+            <h3>Booking Summary</h3>
+            <div class="summary-row">
+                <span>Package</span>
+                <span id="summaryPackage">Goa Beach Escape</span>
+            </div>
+            <div class="summary-row">
+                <span>Travelers</span>
+                <span id="summaryTravelers">2</span>
+            </div>
+            <div class="summary-row">
+                <span>Price per person</span>
+                <span id="summaryPrice">₹14,999</span>
+            </div>
+            <div class="summary-row total">
+                <span>Estimated Total</span>
+                <span id="summaryTotal">₹29,998</span>
+            </div>
+            <div class="summary-note">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>This is an estimate. Final pricing is confirmed by our team based on travel dates and availability.</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="why-choose">
+    <div class="section-title">
+        <h2>Why Book With Us</h2>
+        <p>Simple, transparent booking with real people behind every trip.</p>
+    </div>
+    <div class="why-container">
+        <div class="why-box">
+            <i class="fa-solid fa-lock"></i>
+            <h3>Secure Booking</h3>
+            <p>Your information is safe and only used to plan your trip.</p>
+        </div>
+        <div class="why-box">
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+            <h3>No Hidden Charges</h3>
+            <p>The price you see is the price you pay — always transparent.</p>
+        </div>
+        <div class="why-box">
+            <i class="fa-solid fa-headset"></i>
+            <h3>24×7 Support</h3>
+            <p>Our team is available before, during and after your trip.</p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h2>Vibe Tourism</h2>
+            <p>Explore beautiful destinations, book amazing tours and create unforgettable memories with Vibe Tourism.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-box">
+            <h3>Popular Places</h3>
+            <a href="destinations.html">Goa</a>
+            <a href="destinations.html">Matheran</a>
+            <a href="destinations.html">Kashmir</a>
+            <a href="destinations.html">Manali</a>
+            <a href="destinations.html">Kerala</a>
+            <a href="destinations.html">Jaipur</a>
+        </div>
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Mumbai, Maharashtra</p>
+            <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+            <p><i class="fa-solid fa-envelope"></i> info@vibetourism.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Vibe Tourism | All Rights Reserved.</p></div>
+</footer>
+
+<button id="topBtn"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/script.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

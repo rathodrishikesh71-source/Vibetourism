@@ -1,0 +1,10 @@
+{
+  "name": "vibe-tourism",
+  "version": "1.0.0",
+  "description": "Vibe Tourism - website + backend ek saath (zero dependencies, Node 22.5+)",
+  "scripts": {
+    "start": "cd api && node --no-warnings server.js",
+    "test": "cd api && node --no-warnings test.js"
+  },
+  "engines": { "node": ">=22.5" }
+}
